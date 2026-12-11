@@ -1,0 +1,291 @@
+{
+  "Baseline XGBoost": {
+    "model_name": "Baseline XGBoost",
+    "model_load_ms": 6.368,
+    "prediction_single_df": {
+      "operation_name": "Prediction (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 5.575,
+      "median_ms": 5.59,
+      "p95_ms": 5.975,
+      "std_ms": 0.292,
+      "min_ms": 4.415,
+      "max_ms": 6.361,
+      "meets_sub_5ms_target": false
+    },
+    "prediction_single_numpy": {
+      "operation_name": "Prediction (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 1.195,
+      "median_ms": 1.168,
+      "p95_ms": 1.487,
+      "std_ms": 0.189,
+      "min_ms": 0.894,
+      "max_ms": 2.423,
+      "meets_sub_5ms_target": true
+    },
+    "prediction_batch_100": {
+      "operation_name": "Prediction (Batch = 100)",
+      "iterations": 100,
+      "mean_ms": 6.41,
+      "median_ms": 5.79,
+      "p95_ms": 9.124,
+      "std_ms": 3.116,
+      "min_ms": 4.561,
+      "max_ms": 28.591,
+      "meets_sub_5ms_target": false
+    },
+    "shap_single_df": {
+      "operation_name": "TreeSHAP (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 7.835,
+      "median_ms": 7.842,
+      "p95_ms": 8.265,
+      "std_ms": 0.381,
+      "min_ms": 6.596,
+      "max_ms": 9.413,
+      "meets_sub_5ms_target": false
+    },
+    "shap_single_numpy": {
+      "operation_name": "TreeSHAP (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 2.702,
+      "median_ms": 2.605,
+      "p95_ms": 3.433,
+      "std_ms": 0.394,
+      "min_ms": 1.934,
+      "max_ms": 4.427,
+      "meets_sub_5ms_target": true
+    },
+    "shap_batch_100": {
+      "operation_name": "TreeSHAP (Batch = 100)",
+      "iterations": 20,
+      "mean_ms": 17.807,
+      "median_ms": 17.136,
+      "p95_ms": 23.502,
+      "std_ms": 2.461,
+      "min_ms": 14.38,
+      "max_ms": 23.767,
+      "meets_sub_5ms_target": false
+    },
+    "lime_single": {
+      "operation_name": "LIME (Single Sample, num_samples=500)",
+      "iterations": 10,
+      "mean_ms": 389.699,
+      "median_ms": 381.899,
+      "p95_ms": 435.152,
+      "std_ms": 25.474,
+      "min_ms": 368.177,
+      "max_ms": 460.182,
+      "meets_sub_5ms_target": false
+    },
+    "combined_single_df": {
+      "operation_name": "Combined Pred + TreeSHAP (DataFrame)",
+      "iterations": 100,
+      "mean_ms": 13.756,
+      "median_ms": 13.758,
+      "p95_ms": 14.705,
+      "std_ms": 0.645,
+      "min_ms": 12.247,
+      "max_ms": 16.901,
+      "meets_sub_5ms_target": false
+    },
+    "combined_single_numpy": {
+      "operation_name": "Combined Pred + TreeSHAP (NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 3.95,
+      "median_ms": 3.85,
+      "p95_ms": 4.526,
+      "std_ms": 0.379,
+      "min_ms": 3.159,
+      "max_ms": 5.967,
+      "meets_sub_5ms_target": true
+    }
+  },
+  "CatBoost": {
+    "model_name": "CatBoost",
+    "model_load_ms": 1.321,
+    "prediction_single_df": {
+      "operation_name": "Prediction (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 2.129,
+      "median_ms": 1.888,
+      "p95_ms": 3.256,
+      "std_ms": 0.503,
+      "min_ms": 1.656,
+      "max_ms": 4.387,
+      "meets_sub_5ms_target": true
+    },
+    "prediction_single_numpy": {
+      "operation_name": "Prediction (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 0.753,
+      "median_ms": 0.723,
+      "p95_ms": 1.044,
+      "std_ms": 0.224,
+      "min_ms": 0.506,
+      "max_ms": 2.476,
+      "meets_sub_5ms_target": true
+    },
+    "prediction_batch_100": {
+      "operation_name": "Prediction (Batch = 100)",
+      "iterations": 100,
+      "mean_ms": 2.169,
+      "median_ms": 1.96,
+      "p95_ms": 3.092,
+      "std_ms": 0.426,
+      "min_ms": 1.892,
+      "max_ms": 3.805,
+      "meets_sub_5ms_target": true
+    },
+    "shap_single_df": {
+      "operation_name": "TreeSHAP (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 6.097,
+      "median_ms": 5.896,
+      "p95_ms": 7.65,
+      "std_ms": 0.825,
+      "min_ms": 5.188,
+      "max_ms": 8.228,
+      "meets_sub_5ms_target": false
+    },
+    "shap_single_numpy": {
+      "operation_name": "TreeSHAP (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 4.803,
+      "median_ms": 4.563,
+      "p95_ms": 6.352,
+      "std_ms": 0.739,
+      "min_ms": 4.046,
+      "max_ms": 7.367,
+      "meets_sub_5ms_target": true
+    },
+    "shap_batch_100": {
+      "operation_name": "TreeSHAP (Batch = 100)",
+      "iterations": 20,
+      "mean_ms": 58.509,
+      "median_ms": 58.417,
+      "p95_ms": 61.409,
+      "std_ms": 1.862,
+      "min_ms": 55.333,
+      "max_ms": 62.093,
+      "meets_sub_5ms_target": false
+    },
+    "lime_single": null,
+    "combined_single_df": {
+      "operation_name": "Combined Pred + TreeSHAP (DataFrame)",
+      "iterations": 100,
+      "mean_ms": 8.108,
+      "median_ms": 8.081,
+      "p95_ms": 9.726,
+      "std_ms": 0.856,
+      "min_ms": 7.058,
+      "max_ms": 11.165,
+      "meets_sub_5ms_target": false
+    },
+    "combined_single_numpy": {
+      "operation_name": "Combined Pred + TreeSHAP (NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 5.419,
+      "median_ms": 5.139,
+      "p95_ms": 6.897,
+      "std_ms": 0.683,
+      "min_ms": 4.682,
+      "max_ms": 7.599,
+      "meets_sub_5ms_target": false
+    }
+  },
+  "LightGBM": {
+    "model_name": "LightGBM",
+    "model_load_ms": 4.506,
+    "prediction_single_df": {
+      "operation_name": "Prediction (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 6.152,
+      "median_ms": 3.505,
+      "p95_ms": 14.776,
+      "std_ms": 9.893,
+      "min_ms": 2.77,
+      "max_ms": 75.721,
+      "meets_sub_5ms_target": true
+    },
+    "prediction_single_numpy": {
+      "operation_name": "Prediction (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 3.051,
+      "median_ms": 2.875,
+      "p95_ms": 3.959,
+      "std_ms": 0.464,
+      "min_ms": 2.498,
+      "max_ms": 4.749,
+      "meets_sub_5ms_target": true
+    },
+    "prediction_batch_100": {
+      "operation_name": "Prediction (Batch = 100)",
+      "iterations": 100,
+      "mean_ms": 4.038,
+      "median_ms": 4.01,
+      "p95_ms": 4.653,
+      "std_ms": 0.297,
+      "min_ms": 3.625,
+      "max_ms": 5.281,
+      "meets_sub_5ms_target": true
+    },
+    "shap_single_df": {
+      "operation_name": "TreeSHAP (Single DataFrame)",
+      "iterations": 100,
+      "mean_ms": 2.694,
+      "median_ms": 2.604,
+      "p95_ms": 3.785,
+      "std_ms": 0.514,
+      "min_ms": 2.033,
+      "max_ms": 4.636,
+      "meets_sub_5ms_target": true
+    },
+    "shap_single_numpy": {
+      "operation_name": "TreeSHAP (Single NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 1.215,
+      "median_ms": 1.214,
+      "p95_ms": 2.084,
+      "std_ms": 0.292,
+      "min_ms": 0.84,
+      "max_ms": 2.478,
+      "meets_sub_5ms_target": true
+    },
+    "shap_batch_100": {
+      "operation_name": "TreeSHAP (Batch = 100)",
+      "iterations": 20,
+      "mean_ms": 24.214,
+      "median_ms": 24.172,
+      "p95_ms": 27.985,
+      "std_ms": 3.036,
+      "min_ms": 18.872,
+      "max_ms": 32.237,
+      "meets_sub_5ms_target": false
+    },
+    "lime_single": null,
+    "combined_single_df": {
+      "operation_name": "Combined Pred + TreeSHAP (DataFrame)",
+      "iterations": 100,
+      "mean_ms": 6.556,
+      "median_ms": 6.366,
+      "p95_ms": 7.717,
+      "std_ms": 0.77,
+      "min_ms": 5.347,
+      "max_ms": 8.02,
+      "meets_sub_5ms_target": false
+    },
+    "combined_single_numpy": {
+      "operation_name": "Combined Pred + TreeSHAP (NumPy Array)",
+      "iterations": 100,
+      "mean_ms": 4.27,
+      "median_ms": 4.055,
+      "p95_ms": 5.491,
+      "std_ms": 0.708,
+      "min_ms": 3.532,
+      "max_ms": 8.519,
+      "meets_sub_5ms_target": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "before_counts": {
+    "legitimate": 199020,
+    "fraud": 344
+  },
+  "before_frauds": 344,
+  "before_legit": 199020,
+  "before_total": 199364,
+  "after_counts": {
+    "legitimate": 199020,
+    "fraud": 199020
+  },
+  "after_frauds": 199020,
+  "after_legit": 199020,
+  "after_total": 398040,
+  "resampling_duration_sec": 790.87
+}

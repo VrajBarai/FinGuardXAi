@@ -1,0 +1,195 @@
+{
+  "model_name": "Baseline XGBoost",
+  "mean_shap_spearman": 0.964738598442714,
+  "mean_shap_top_5_overlap": 0.95,
+  "mean_lime_top_5_overlap": 0.5,
+  "lime_repeatability_overlap": 0.2,
+  "shap_instance_results": [
+    {
+      "transaction_id": "True_Positive_row_987",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "SHAP",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.9951056729699665,
+      "top_5_feature_overlap": 1.0,
+      "mean_abs_attribution_change": 0.009494043638308842,
+      "original_top_5": [
+        "V14",
+        "V10",
+        "V7",
+        "V17",
+        "V4"
+      ],
+      "perturbed_top_5": [
+        "V14",
+        "V10",
+        "V7",
+        "V17",
+        "V4"
+      ]
+    },
+    {
+      "transaction_id": "True_Negative_row_0",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "SHAP",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.9608453837597329,
+      "top_5_feature_overlap": 0.8,
+      "mean_abs_attribution_change": 0.02594164661131799,
+      "original_top_5": [
+        "V4",
+        "V14",
+        "V25",
+        "Amount",
+        "V8"
+      ],
+      "perturbed_top_5": [
+        "V4",
+        "V14",
+        "V25",
+        "V8",
+        "V28"
+      ]
+    },
+    {
+      "transaction_id": "False_Positive_row_30511",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "SHAP",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.9924360400444937,
+      "top_5_feature_overlap": 1.0,
+      "mean_abs_attribution_change": 0.012655288136253754,
+      "original_top_5": [
+        "V14",
+        "V10",
+        "V21",
+        "V27",
+        "V4"
+      ],
+      "perturbed_top_5": [
+        "V14",
+        "V10",
+        "V21",
+        "V27",
+        "V4"
+      ]
+    },
+    {
+      "transaction_id": "False_Negative_row_1693",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "SHAP",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.9105672969966631,
+      "top_5_feature_overlap": 1.0,
+      "mean_abs_attribution_change": 0.04474112436485787,
+      "original_top_5": [
+        "V4",
+        "V13",
+        "V17",
+        "V22",
+        "V16"
+      ],
+      "perturbed_top_5": [
+        "V4",
+        "V13",
+        "V17",
+        "V22",
+        "V16"
+      ]
+    }
+  ],
+  "lime_instance_results": [
+    {
+      "transaction_id": "True_Positive_row_987",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "LIME",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.4,
+      "top_5_feature_overlap": 0.4,
+      "mean_abs_attribution_change": 0.0,
+      "original_top_5": [
+        "V1",
+        "V4",
+        "V1",
+        "V2",
+        "V2"
+      ],
+      "perturbed_top_5": [
+        "V2",
+        "V4",
+        "V2",
+        "V2",
+        "V7"
+      ]
+    },
+    {
+      "transaction_id": "True_Negative_row_0",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "LIME",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.6,
+      "top_5_feature_overlap": 0.6,
+      "mean_abs_attribution_change": 0.0,
+      "original_top_5": [
+        "V4",
+        "V8",
+        "V1",
+        "V1",
+        "V2"
+      ],
+      "perturbed_top_5": [
+        "V4",
+        "V3",
+        "V1",
+        "Amount",
+        "V2"
+      ]
+    },
+    {
+      "transaction_id": "False_Positive_row_30511",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "LIME",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.6,
+      "top_5_feature_overlap": 0.6,
+      "mean_abs_attribution_change": 0.0,
+      "original_top_5": [
+        "V1",
+        "V4",
+        "V1",
+        "V2",
+        "V2"
+      ],
+      "perturbed_top_5": [
+        "V4",
+        "V1",
+        "V2",
+        "V2",
+        "V1"
+      ]
+    },
+    {
+      "transaction_id": "False_Negative_row_1693",
+      "model_name": "Baseline XGBoost",
+      "explainer_type": "LIME",
+      "perturbation_scale": 0.02,
+      "spearman_rank_correlation": 0.4,
+      "top_5_feature_overlap": 0.4,
+      "mean_abs_attribution_change": 0.0,
+      "original_top_5": [
+        "V4",
+        "V1",
+        "V5",
+        "V1",
+        "V1"
+      ],
+      "perturbed_top_5": [
+        "V4",
+        "Amount",
+        "V2",
+        "V1",
+        "V1"
+      ]
+    }
+  ]
+}

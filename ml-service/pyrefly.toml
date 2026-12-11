@@ -1,0 +1,4 @@
+# Pyrefly Configuration for ml-service
+search-path = [
+    "src"
+]

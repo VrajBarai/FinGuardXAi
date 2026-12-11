@@ -1,0 +1,44 @@
+server:
+  port: 0
+
+spring:
+  application:
+    name: finguard-backend-test
+  datasource:
+    url: jdbc:h2:mem:finguard_test;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE;MODE=PostgreSQL
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+    show-sql: false
+  flyway:
+    enabled: false
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: true
+    parser:
+      allow-non-numeric-numbers: false
+
+finguard:
+  ml-service:
+    base-url: http://localhost:8000
+    connect-timeout: 2s
+    read-timeout: 5s
+    lime-read-timeout: 10s
+  security:
+    jwt:
+      secret: "test-jwt-secret-key-for-hermetic-unit-testing-min-256-bits-ok!"
+      expiration-ms: 3600000
+      issuer: finguard-test
+    admin:
+      bootstrap-enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.finguard: INFO

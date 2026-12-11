@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-10-10T18:57:13.084287+00:00",
+  "random_seed": 42,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "total_rows": 284807,
+  "total_columns": 31,
+  "total_fraud": 492,
+  "total_legit": 284315,
+  "train": {
+    "row_count": 199364,
+    "col_count": 31,
+    "fraud_count": 344,
+    "legit_count": 199020,
+    "fraud_ratio": 0.0017254870488152324,
+    "legit_ratio": 0.9982745129511847
+  },
+  "val": {
+    "row_count": 42721,
+    "col_count": 31,
+    "fraud_count": 74,
+    "legit_count": 42647,
+    "fraud_ratio": 0.0017321691907960957,
+    "legit_ratio": 0.9982678308092039
+  },
+  "test": {
+    "row_count": 42722,
+    "col_count": 31,
+    "fraud_count": 74,
+    "legit_count": 42648,
+    "fraud_ratio": 0.0017321286456626562,
+    "legit_ratio": 0.9982678713543374
+  },
+  "zero_overlap_verified": true,
+  "overlap_count": 0,
+  "output_files": {
+    "train": "C:\\Users\\Lenovo\\Desktop\\FinGuardXAi\\data\\processed\\train.csv",
+    "val": "C:\\Users\\Lenovo\\Desktop\\FinGuardXAi\\data\\processed\\val.csv",
+    "test": "C:\\Users\\Lenovo\\Desktop\\FinGuardXAi\\data\\processed\\test.csv",
+    "metadata": "C:\\Users\\Lenovo\\Desktop\\FinGuardXAi\\data\\processed\\split_metadata.json"
+  }
+}

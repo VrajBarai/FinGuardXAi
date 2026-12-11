@@ -1,0 +1,5 @@
+# Pyrefly Configuration
+# Defines source directory for module and import resolution
+search-path = [
+    "ml-service/src"
+]

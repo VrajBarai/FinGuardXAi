@@ -1,0 +1,327 @@
+{
+  "True_Positive": {
+    "validation_row_index": 987,
+    "actual_label": 1,
+    "actual_label_name": "Fraud",
+    "transaction_id": "True_Positive_row_987",
+    "model_name": "Baseline XGBoost",
+    "predicted_probability": 0.9857218265533447,
+    "threshold": 0.5,
+    "predicted_class": 1,
+    "intercept": -0.015758224922422417,
+    "surrogate_score_r2": 0.060267541051673756,
+    "top_supporting_features": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.010211085992844036
+      },
+      {
+        "rule": "V14 <= -0.34",
+        "weight": 0.009775878748101319
+      },
+      {
+        "rule": "V8 <= -0.20",
+        "weight": 0.009362699013330127
+      },
+      {
+        "rule": "V7 <= -0.54",
+        "weight": 0.009075319563367903
+      },
+      {
+        "rule": "V17 <= -0.47",
+        "weight": 0.008803000152506542
+      },
+      {
+        "rule": "V12 <= -0.34",
+        "weight": 0.00825033498851664
+      },
+      {
+        "rule": "V21 > 0.18",
+        "weight": 0.008219435542014807
+      },
+      {
+        "rule": "-0.00 < V25 <= 0.33",
+        "weight": 0.008207630065140584
+      }
+    ],
+    "top_opposing_features": [],
+    "all_weights": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.010211085992844036
+      },
+      {
+        "rule": "V14 <= -0.34",
+        "weight": 0.009775878748101319
+      },
+      {
+        "rule": "V8 <= -0.20",
+        "weight": 0.009362699013330127
+      },
+      {
+        "rule": "V7 <= -0.54",
+        "weight": 0.009075319563367903
+      },
+      {
+        "rule": "V17 <= -0.47",
+        "weight": 0.008803000152506542
+      },
+      {
+        "rule": "V12 <= -0.34",
+        "weight": 0.00825033498851664
+      },
+      {
+        "rule": "V21 > 0.18",
+        "weight": 0.008219435542014807
+      },
+      {
+        "rule": "-0.00 < V25 <= 0.33",
+        "weight": 0.008207630065140584
+      }
+    ]
+  },
+  "True_Negative": {
+    "validation_row_index": 0,
+    "actual_label": 0,
+    "actual_label_name": "Legitimate",
+    "transaction_id": "True_Negative_row_0",
+    "model_name": "Baseline XGBoost",
+    "predicted_probability": 1.0098623533849604e-05,
+    "threshold": 0.5,
+    "predicted_class": 0,
+    "intercept": -5.014188312374527e-05,
+    "surrogate_score_r2": 0.02126003599179327,
+    "top_supporting_features": [
+      {
+        "rule": "-0.32 < V26 <= -0.09",
+        "weight": 0.0008474844773534696
+      },
+      {
+        "rule": "-0.64 < V5 <= -0.07",
+        "weight": 0.0007447766146919702
+      },
+      {
+        "rule": "-0.30 < V6 <= 0.41",
+        "weight": 0.0006985986179033007
+      },
+      {
+        "rule": "V24 <= -0.34",
+        "weight": 0.000648732305670686
+      },
+      {
+        "rule": "V10 <= -0.50",
+        "weight": 0.0005007296189312529
+      }
+    ],
+    "top_opposing_features": [
+      {
+        "rule": "V4 <= -0.91",
+        "weight": -0.0005846508384197363
+      },
+      {
+        "rule": "0.06 < V14 <= 0.47",
+        "weight": -0.0005664498583874398
+      },
+      {
+        "rule": "0.01 < V19 <= 0.43",
+        "weight": -0.0004373988477342089
+      }
+    ],
+    "all_weights": [
+      {
+        "rule": "-0.32 < V26 <= -0.09",
+        "weight": 0.0008474844773534696
+      },
+      {
+        "rule": "-0.64 < V5 <= -0.07",
+        "weight": 0.0007447766146919702
+      },
+      {
+        "rule": "-0.30 < V6 <= 0.41",
+        "weight": 0.0006985986179033007
+      },
+      {
+        "rule": "V24 <= -0.34",
+        "weight": 0.000648732305670686
+      },
+      {
+        "rule": "V4 <= -0.91",
+        "weight": -0.0005846508384197363
+      },
+      {
+        "rule": "0.06 < V14 <= 0.47",
+        "weight": -0.0005664498583874398
+      },
+      {
+        "rule": "V10 <= -0.50",
+        "weight": 0.0005007296189312529
+      },
+      {
+        "rule": "0.01 < V19 <= 0.43",
+        "weight": -0.0004373988477342089
+      }
+    ]
+  },
+  "False_Positive": {
+    "validation_row_index": 30511,
+    "actual_label": 0,
+    "actual_label_name": "Legitimate",
+    "transaction_id": "False_Positive_row_30511",
+    "model_name": "Baseline XGBoost",
+    "predicted_probability": 0.7224611043930054,
+    "threshold": 0.5,
+    "predicted_class": 1,
+    "intercept": -0.010320067437265235,
+    "surrogate_score_r2": 0.05958844575851674,
+    "top_supporting_features": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.007525949363863863
+      },
+      {
+        "rule": "V16 <= -0.55",
+        "weight": 0.0066582929622134145
+      },
+      {
+        "rule": "-0.32 < V26 <= -0.09",
+        "weight": 0.006347833777934665
+      },
+      {
+        "rule": "V17 <= -0.47",
+        "weight": 0.006157807648934815
+      },
+      {
+        "rule": "V25 > 0.33",
+        "weight": 0.0060105026736738355
+      },
+      {
+        "rule": "Amount <= -0.21",
+        "weight": 0.005778885674627689
+      },
+      {
+        "rule": "V11 > 0.74",
+        "weight": 0.0057723581920431245
+      },
+      {
+        "rule": "Time <= -0.82",
+        "weight": 0.0049510880557831856
+      }
+    ],
+    "top_opposing_features": [],
+    "all_weights": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.007525949363863863
+      },
+      {
+        "rule": "V16 <= -0.55",
+        "weight": 0.0066582929622134145
+      },
+      {
+        "rule": "-0.32 < V26 <= -0.09",
+        "weight": 0.006347833777934665
+      },
+      {
+        "rule": "V17 <= -0.47",
+        "weight": 0.006157807648934815
+      },
+      {
+        "rule": "V25 > 0.33",
+        "weight": 0.0060105026736738355
+      },
+      {
+        "rule": "Amount <= -0.21",
+        "weight": 0.005778885674627689
+      },
+      {
+        "rule": "V11 > 0.74",
+        "weight": 0.0057723581920431245
+      },
+      {
+        "rule": "Time <= -0.82",
+        "weight": 0.0049510880557831856
+      }
+    ]
+  },
+  "False_Negative": {
+    "validation_row_index": 1693,
+    "actual_label": 1,
+    "actual_label_name": "Fraud",
+    "transaction_id": "False_Negative_row_1693",
+    "model_name": "Baseline XGBoost",
+    "predicted_probability": 0.007050550077110529,
+    "threshold": 0.5,
+    "predicted_class": 0,
+    "intercept": -0.0006759294460393179,
+    "surrogate_score_r2": 0.054242508201115314,
+    "top_supporting_features": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.0009910013684495014
+      },
+      {
+        "rule": "V14 <= -0.34",
+        "weight": 0.0007533685262996914
+      },
+      {
+        "rule": "V12 <= -0.34",
+        "weight": 0.0005992291099312486
+      },
+      {
+        "rule": "0.03 < V1 <= 1.34",
+        "weight": 0.0003529939539362218
+      },
+      {
+        "rule": "-0.00 < V27 <= 0.12",
+        "weight": 0.0003264713189029208
+      },
+      {
+        "rule": "V24 <= -0.34",
+        "weight": 0.00030694141382299744
+      },
+      {
+        "rule": "-0.16 < V23 <= 0.01",
+        "weight": 0.0002985215741692513
+      },
+      {
+        "rule": "-0.07 < V5 <= 0.62",
+        "weight": 0.00022819281023519453
+      }
+    ],
+    "top_opposing_features": [],
+    "all_weights": [
+      {
+        "rule": "V4 > 0.70",
+        "weight": 0.0009910013684495014
+      },
+      {
+        "rule": "V14 <= -0.34",
+        "weight": 0.0007533685262996914
+      },
+      {
+        "rule": "V12 <= -0.34",
+        "weight": 0.0005992291099312486
+      },
+      {
+        "rule": "0.03 < V1 <= 1.34",
+        "weight": 0.0003529939539362218
+      },
+      {
+        "rule": "-0.00 < V27 <= 0.12",
+        "weight": 0.0003264713189029208
+      },
+      {
+        "rule": "V24 <= -0.34",
+        "weight": 0.00030694141382299744
+      },
+      {
+        "rule": "-0.16 < V23 <= 0.01",
+        "weight": 0.0002985215741692513
+      },
+      {
+        "rule": "-0.07 < V5 <= 0.62",
+        "weight": 0.00022819281023519453
+      }
+    ]
+  }
+}

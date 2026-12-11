@@ -1,0 +1,102 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editor configuration
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (keep raw & processed datasets out of version control)
+data/raw/**/*.csv
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.tar.gz
+data/processed/**/*.csv
+data/processed/*.csv
+data/processed/*.csv.gz
+data/processed/*.parquet
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Machine Learning Artifacts & Checkpoints
+artifacts/**/*.joblib
+artifacts/*.joblib
+artifacts/**/*.pkl
+artifacts/*.pkl
+artifacts/**/*.onnx
+artifacts/*.onnx
+artifacts/**/*.json
+artifacts/*.json
+!artifacts/.gitkeep
+!artifacts/README.md
+
+# Reports & Profiling logs
+reports/*.html
+reports/*.png
+reports/*.pdf
+!reports/.gitkeep
+!reports/README.md
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Java / Maven / Spring Boot
+backend/target/
+backend/*.jar
+backend/*.war
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.class
+
+# Logs
+*.log
+logs/
+
+# Environment variables (keep template)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Training temp & local scratch files
+catboost_info/
+scratch/

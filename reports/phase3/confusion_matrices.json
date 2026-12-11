@@ -1,0 +1,41 @@
+{
+  "baseline_T05": {
+    "tp": 54,
+    "fp": 2,
+    "tn": 42645,
+    "fn": 20
+  },
+  "baseline_Topt": {
+    "threshold": 0.17251256281407037,
+    "tp": 58,
+    "fp": 4,
+    "tn": 42643,
+    "fn": 16
+  },
+  "smote_tomek_T05": {
+    "tp": 62,
+    "fp": 179,
+    "tn": 42468,
+    "fn": 12
+  },
+  "smote_tomek_Topt": {
+    "threshold": 0.9604522613065327,
+    "tp": 57,
+    "fp": 12,
+    "tn": 42635,
+    "fn": 17
+  },
+  "class_weight_T05": {
+    "tp": 60,
+    "fp": 36,
+    "tn": 42611,
+    "fn": 14
+  },
+  "class_weight_Topt": {
+    "threshold": 0.9801507537688443,
+    "tp": 53,
+    "fp": 3,
+    "tn": 42644,
+    "fn": 21
+  }
+}
